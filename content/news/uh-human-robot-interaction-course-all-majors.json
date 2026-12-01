@@ -1,0 +1,49 @@
+{
+  "slug": "uh-human-robot-interaction-course-all-majors",
+  "title": "Human-Robot Interaction course welcomes students across majors",
+  "summary": "Chorong Park invited University of Houston students to explore evidence-informed robot design for health, with no prior robotics experience required.",
+  "category": "Teaching and mentoring",
+  "postId": "7528097062899486720",
+  "originalDate": "2026-11-16",
+  "publishedDate": "2026-12-01",
+  "sourcePhotoCount": 1,
+  "sources": [
+    {
+      "id": "linkedin",
+      "label": "Chorong Park's original course announcement and illustrated flyer",
+      "url": "https://www.linkedin.com/posts/cparkphd_humanrobotinteraction-humancenteredai-designforhealth-activity-7528097062899486720-lYT-"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Chorong Park invited University of Houston students from any major to join her Human-Robot Interaction course in a November 16 announcement. The course asks students to explore how robotic systems might address health needs, including those of older adults and people with disabilities. No prior robotics experience is required.",
+      "sourceIds": ["linkedin"]
+    },
+    {
+      "text": "Students will learn to explain the reasoning behind their design decisions, use scientific evidence, and apply research methods to create and evaluate user-centered systems. The emphasis is not simply on building a robot: it is on understanding whose needs a design serves and how to assess whether the idea fits those needs.",
+      "sourceIds": ["linkedin"]
+    },
+    {
+      "text": "The announcement lists INDS 3397, class number 14204, on Tuesdays from 1 to 4 p.m. Its accompanying flyer encourages interdisciplinary teamwork and notes that building a physical robot is not required. Students can bring different skills to the same design question.",
+      "sourceIds": ["linkedin"]
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/news/uh-human-robot-interaction-course-01.jpg",
+      "alt": "White and red University of Houston Human-Robot Interaction course flyer with an illustration of students gathered around a robot and details for INDS 3397, class 14204.",
+      "caption": "The illustrated course flyer shared with Park's announcement. It welcomes students from all majors without prior robotics experience.",
+      "width": 1102,
+      "height": 1427,
+      "afterParagraph": 0,
+      "sha256": "0e34506806143dc86158fa4fa040d9b4c17f4dd853bb046afad51133bc5366a3"
+    }
+  ],
+  "review": {
+    "status": "passed",
+    "checkedOn": "2026-12-01",
+    "fullTextVerified": true,
+    "allPhotosVerified": true,
+    "notes": "Full caption, author profile, permalink and single illustrated flyer verified on the original LinkedIn page and expanded connected feed. Public SocialMediaPosting metadata confirms November 16, 2026. The original image was downloaded from its observed full-resolution URL, visually matched to both rendered sources and preserved without editing; dimensions and SHA-256 recorded. Course details are attributed to the announcement; no semester, ongoing registration availability or completed student outcomes inferred. No confidential research details included."
+  }
+}
