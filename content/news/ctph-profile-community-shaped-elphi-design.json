@@ -1,0 +1,58 @@
+{
+  "slug": "ctph-profile-community-shaped-elphi-design",
+  "title": "CTPH profile traces how older adults' experiences shape Elphi",
+  "summary": "A researcher profile connects Chorong Park's community volunteering with ELARA's approach to designing a social robot alongside older adults.",
+  "category": "In the news",
+  "postId": "7529552308930715649",
+  "originalDate": "2026-11-20",
+  "publishedDate": "2026-12-01",
+  "sourcePhotoCount": 1,
+  "sources": [
+    {
+      "id": "linkedin",
+      "label": "Chorong Park's original reflection and shared screenshot",
+      "url": "https://www.linkedin.com/posts/cparkphd_during-my-phd-at-purdue-i-spent-more-than-activity-7529552308930715649-_HwF"
+    },
+    {
+      "id": "ctph",
+      "label": "Consortium for Translational and Precision Health researcher profile",
+      "url": "https://www.ctph-texas.org/news/meet-the-researcher-dr-chorong-park-uses-robotics-to-support-healthy-aging"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Chorong Park shared a Consortium for Translational and Precision Health profile on November 20, reflecting on the community experiences behind ELARA's work on Elphi. The story connects her volunteering with older adults to the lab's approach to developing a social robot for everyday health habits.",
+      "sourceIds": ["linkedin", "ctph"]
+    },
+    {
+      "text": "Park recalled helping people connect devices during her PhD at Purdue and sharing familiar music with people living with dementia. She says those conversations continue to influence how she approaches design, keeping people's experiences at the starting point rather than treating them as feedback after a product is built.",
+      "sourceIds": ["linkedin", "ctph"]
+    },
+    {
+      "text": "At the University of Houston, Park and her students asked older adults what they wanted help with, how a robot should look and behave, and which features they would use. Park says those answers shaped Elphi's first design. The robot is being developed to encourage habits such as drinking water and staying active.",
+      "sourceIds": ["linkedin", "ctph"]
+    },
+    {
+      "text": "She also credited Sandy Harris and the consortium's Community Responsive Studio with helping her connect to Houston's aging-services community when she arrived in the city.",
+      "sourceIds": ["linkedin", "ctph"]
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/news/ctph-chorong-park-profile-01.jpg",
+      "alt": "Full phone screenshot of the Consortium for Translational and Precision Health website showing its researcher-profile headline about Chorong Park and robotics for healthy aging.",
+      "caption": "Park's original screenshot of the CTPH researcher profile, preserved in full. The linked article is credited to the consortium.",
+      "width": 1125,
+      "height": 2436,
+      "afterParagraph": 0,
+      "sha256": "0c09cf8b8ce2d1082ae243d34539fb7c440b982c23df42e9a4de8a9d68767b6a"
+    }
+  ],
+  "review": {
+    "status": "passed",
+    "checkedOn": "2026-12-01",
+    "fullTextVerified": true,
+    "allPhotosVerified": true,
+    "notes": "Full caption, author profile, permalink and one-image count verified in the expanded connected feed and original LinkedIn page and viewer. Public SocialMediaPosting metadata confirms November 20, 2026. The consortium's original profile corroborates the community-design context. The complete 1125 by 2436 original screenshot was acquired from the observed full-size LinkedIn image URL, visually inspected against the source and preserved byte-for-byte with its SHA-256. Personal reflections are attributed to Park; Elphi's intended support is distinguished from demonstrated health benefits. No third-party article text reproduced beyond the owner's original screenshot, and no confidential research detail included."
+  }
+}
