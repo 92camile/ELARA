@@ -1,0 +1,44 @@
+{
+  "slug": "epfl-social-robots-older-adults-talk-announcement",
+  "title": "EPFL talk announcement puts older adults' choices at the center of robot design",
+  "summary": "Chorong Park announced an invited EPFL Robotics Center talk on how older adults shape a social robot's movement, voice and timing.",
+  "category": "Talks and research exchange",
+  "postId": "7529226099306774529",
+  "originalDate": "2026-11-19",
+  "publishedDate": "2026-12-01",
+  "sourcePhotoCount": 0,
+  "sources": [
+    {
+      "id": "linkedin",
+      "label": "Chorong Park's original talk announcement",
+      "url": "https://www.linkedin.com/posts/cparkphd_designing-social-robots-with-older-adults-activity-7529226099306774529-1orm"
+    },
+    {
+      "id": "epfl",
+      "label": "EPFL's official event listing",
+      "url": "https://memento.epfl.ch/event/designing-social-robots-with-older-adults-context/"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Chorong Park announced an invited talk at the EPFL Robotics Center on November 19, asking when a social robot should offer help, wait or give someone space. EPFL listed the talk, Designing Social Robots with Older Adults: Context, Adaptation, and Dignity, for November 23, 2026.",
+      "sourceIds": ["linkedin", "epfl"]
+    },
+    {
+      "text": "Park planned to draw on research with older adults in rural Indiana and urban Houston. Their feedback informs decisions about a robot's movement, voice and timing. Her announcement emphasizes whether people can understand what a robot is about to do, change the assistance it offers or ask it to stop.",
+      "sourceIds": ["linkedin"]
+    },
+    {
+      "text": "That framing makes personal choice a practical design question, not just a general aspiration: assistance needs to leave room for someone to decline it. The official listing scheduled the session for 11 a.m. to noon CET in room ELE 117 and online, with the Robotics Center as organizer.",
+      "sourceIds": ["linkedin", "epfl"]
+    }
+  ],
+  "photos": [],
+  "review": {
+    "status": "passed",
+    "checkedOn": "2026-12-01",
+    "fullTextVerified": true,
+    "allPhotosVerified": true,
+    "notes": "Full original caption, author profile and permalink verified against the expanded connected feed and original LinkedIn page. Public SocialMediaPosting metadata confirms November 19, 2026. EPFL's official event page confirms the title, speaker, November 23 date, time, room, online option and organizer. This article reports the announcement and scheduled details, not confirmed completion or attendance. The post contains no original photo gallery; the external event preview thumbnail is not treated as an original image. No ranking, clinical benefit or confidential project detail asserted."
+  }
+}
